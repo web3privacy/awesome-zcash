@@ -143,6 +143,7 @@ _Always verify current privacy policies and support._
 - z.cash — Official user site (wallets, learn, ecosystem). https://z.cash
 - zcash.school — Structured resources/tutorials.
 - ZecHub Wiki — Community education, projects, developer guides. https://zechub.wiki
+- ZEC Guide — Free plain-English beginner guide to Zcash (unofficial, independent). https://zec.guide
 
 **Forum**: https://forum.zcashcommunity.com
 **Community**: r/zcash, Discord/Telegram (via ZF links), X (@Zcash, @ZcashFoundation, @zodl_app, @ZingoLabs, etc.)
