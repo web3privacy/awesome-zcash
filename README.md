@@ -145,7 +145,6 @@ _Always verify current privacy policies and support._
 - ZecHub Wiki — Community education, projects, developer guides. https://zechub.wiki
 - ZEC Guide — Free plain-English beginner guide to Zcash (unofficial, independent). https://zec.guide
 
-
 **Forum**: https://forum.zcashcommunity.com
 **Community**: r/zcash, Discord/Telegram (via ZF links), X (@Zcash, @ZcashFoundation, @zodl_app, @ZingoLabs, etc.)
 **Media**: Zcash Media, Zk Av Club, regional content, “My First Zcash” workbook (GitHub massadoptionorg), ZK Radio, ZShieldHer (education for survivors) https://zshieldher.com, ZecForge, etc.
